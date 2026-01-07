@@ -26,6 +26,15 @@ exports.COLOR_THEMES = {
       'gradient-4': '#00F0FF',
     },
   },
+  puppy: {
+    colors: {
+      primary: '#D97706',
+      'gradient-1': '#F59E0B',
+      'gradient-2': '#FCD34D',
+      'gradient-3': '#F87171',
+      'gradient-4': '#FBBF24',
+    },
+  },
   reddie: {
     colors: {
       primary: '#FF4D4D',
