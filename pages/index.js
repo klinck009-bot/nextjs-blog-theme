@@ -17,6 +17,19 @@ export default function Index({ posts, globalData }) {
         <h1 className="mb-12 text-3xl text-center lg:text-5xl">
           {globalData.blogTitle}
         </h1>
+
+        <div className="text-center mb-12 p-8 bg-white/20 dark:bg-black/20 rounded-lg backdrop-blur-md">
+          <p className="text-xl mb-4 font-bold">Dog Walking for People in Perkasie, PA</p>
+          <address className="not-italic text-lg mb-6">
+            233 Laurel Lane<br />
+            Perkasie, PA
+          </address>
+          <a href="tel:2676492363" className="text-4xl lg:text-5xl font-extrabold text-primary hover:underline">
+            267-649-2363
+          </a>
+          <p className="mt-4 opacity-70">Call or Text Today!</p>
+        </div>
+
         <ul className="w-full">
           {posts.map((post) => (
             <li
